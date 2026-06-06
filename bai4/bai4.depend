@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1779986556 source:d:\codingprogram\thuchanhlab4\bai4\cdate.cpp
+	"CDate.h"
+	<iomanip>
+
+1779986416 d:\codingprogram\thuchanhlab4\bai4\cdate.h
+	<iostream>
+

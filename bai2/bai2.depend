@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779982804 source:d:\codingprogram\thuchanhlab4\bai2\main.cpp
+	"PhanSo.h"
+
+1779982533 d:\codingprogram\thuchanhlab4\bai2\phanso.h
+	<iostream>
+	<string>
+
+1779982533 source:d:\codingprogram\thuchanhlab4\bai2\phanso.cpp
+	"PhanSo.h"
+	<cstdlib>
+	<sstream>
+

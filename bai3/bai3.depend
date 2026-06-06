@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1779985952 source:d:\codingprogram\thuchanhlab4\bai3\ctime.cpp
+	"CTime.h"
+	<iomanip>
+
+1779985952 d:\codingprogram\thuchanhlab4\bai3\ctime.h
+	<iostream>
+
+1779985892 source:d:\codingprogram\thuchanhlab4\bai3\main.cpp
+	<windows.h>
+	<conio.h>
+	"CTime.h"
+
